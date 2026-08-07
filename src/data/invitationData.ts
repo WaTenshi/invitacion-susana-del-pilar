@@ -19,9 +19,9 @@ export const invitationData = {
   },
   event: {
     title: 'Baby Shower',
-    date: '2026-09-05T12:00:00',
+    date: '2026-09-05T15:00:00',
     displayDate: 'Sábado 5 de septiembre de 2026',
-    displayTime: '12:00 PM',
+    displayTime: '15:00 horas',
   },
   location: {
     venueName: 'Calle Briceño con Abtao',
