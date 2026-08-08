@@ -35,7 +35,7 @@ export function InvitationReminderModal({ isOpen, onClose, onContinue }: Invitat
         dialogRef.current.querySelectorAll<HTMLElement>('button:not([disabled]), [href], [tabindex]:not([tabindex="-1"])'),
       )
       const firstElement = focusableElements[0]
-      const lastElement = focusableElements.at(-1)
+      const lastElement = focusableElements[focusableElements.length - 1]
 
       if (event.shiftKey && document.activeElement === firstElement) {
         event.preventDefault()
