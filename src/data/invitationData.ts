@@ -32,7 +32,7 @@ export const invitationData = {
   },
   messages: {
     welcome:
-      'Con mucha alegría vivimos la dulce espera de nuestra pequeña Susana del Pilar. Nos encantaría que nos acompañaras en este día tan especial para celebrar juntos su pronta llegada.',
+      'La dulce espera de nuestra pequeña Susana del Pilar. Nos encantaría que nos acompañaras en este día tan especial para celebrar juntos su pronta llegada.',
     special:
       'Susana del Pilar, todavía no conocemos tu mirada ni hemos escuchado tu voz, pero ya eres profundamente amada. Esperamos con mucha ilusión el momento de tenerte en nuestros brazos.',
     gifts:
