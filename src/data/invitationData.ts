@@ -24,11 +24,12 @@ export const invitationData = {
     displayTime: '15:00 horas',
   },
   location: {
-    venueName: 'Calle Briceño con Abtao',
-    address: 'Calle Briceño con Abtao, sector Lorenzo Arenas',
+    venueName: 'Rodolfo Briceño con Abtao',
+    address: 'Rodolfo Briceño con Abtao, Lorenzo Arenas, Concepción',
     sector: 'Lorenzo Arenas',
     city: 'Concepción',
-    googleMapsUrl: '[ENLACE DE GOOGLE MAPS]',
+    googleMapsUrl: 'https://maps.app.goo.gl/YCZiKSm1CwFK3wcR8',
+    googleMapsEmbedUrl: 'https://www.google.com/maps?q=-36.8176891,-73.0712772&z=18&output=embed',
   },
   messages: {
     welcome:
@@ -66,7 +67,7 @@ export const invitationData = {
     { question: '¿Debo confirmar mi asistencia?', answer: 'Sí, por favor confírmanos para que podamos contar contigo.' },
     { question: '¿Puedo asistir con acompañante?', answer: 'Consúltanos por WhatsApp para coordinarlo contigo.' },
     { question: '¿Puedo llevar niños?', answer: 'Consúltanos por WhatsApp y con gusto te orientaremos.' },
-    { question: '¿Dónde se realizará el baby shower?', answer: 'En Calle Briceño con Abtao, sector Lorenzo Arenas.' },
+    { question: '¿Dónde se realizará el baby shower?', answer: 'En la intersección de Rodolfo Briceño con Abtao, sector Lorenzo Arenas.' },
     { question: '¿Existe una sugerencia de regalo?', answer: 'Tu presencia es nuestro mejor regalo. Más arriba encontrarás ideas opcionales y los datos para realizar un aporte si así lo prefieres.' },
     { question: '¿Cómo puedo llegar al lugar?', answer: 'Podrás abrir la ubicación con los botones de la sección “Te esperamos en”.' },
   ],
